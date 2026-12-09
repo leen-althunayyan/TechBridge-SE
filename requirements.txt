@@ -1,0 +1,5 @@
+# TechBridge v1.0 runtime dependencies (pinned, NFR-SEC-23). Python 3.11 or later.
+streamlit[pdf]==1.52.0      # UI framework; the [pdf] extra provides st.pdf for visual PDF previews
+pandas==2.3.3               # dashboard statistics (FR-M6-02)
+python-docx==1.2.0          # DOCX text preview (FR-M2-13)
+tzdata==2025.2              # Asia/Riyadh time-zone data on Windows (zoneinfo)

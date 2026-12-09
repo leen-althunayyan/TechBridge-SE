@@ -1,0 +1,22 @@
+# TechBridge Streamlit configuration (committed). Secrets go in secrets.toml (never committed).
+
+[server]
+maxUploadSize = 10            # MB — resource files are limited to 10 MB (FR-M2-03)
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+showSidebarNavigation = false # the role menu is drawn by the app (UI-03 to UI-05)
+
+# TechBridge palette: deep academic blue with calm slate neutrals.
+# Contrast: text #0F172A on #F8FAFC ≈ 17:1; white on primary #1D4ED8 ≈ 6.7:1 (WCAG AA).
+[theme]
+base = "light"
+primaryColor = "#1D4ED8"              # buttons, links, focus, selected items
+backgroundColor = "#F8FAFC"           # page background
+secondaryBackgroundColor = "#E8EEF7"  # sidebar, inputs, code blocks
+textColor = "#0F172A"                 # body text
+font = "sans serif"

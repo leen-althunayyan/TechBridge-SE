@@ -1,0 +1,10 @@
+[run]
+source = core, services, data
+omit =
+    pages/*
+    ui/*
+    tests/*
+    data/seed.py
+
+[report]
+show_missing = True

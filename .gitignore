@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+
+# Runtime data (never committed): database, uploads, backups
+storage/
+*.db
+*.db-wal
+*.db-shm
+*.zip
+
+# Secrets (C-07)
+.streamlit/secrets.toml
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
